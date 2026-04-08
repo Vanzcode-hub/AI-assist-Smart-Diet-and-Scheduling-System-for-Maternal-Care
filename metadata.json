@@ -1,0 +1,9 @@
+{
+  "name": "Remix: JANANI AI",
+  "description": "A comprehensive maternal care platform featuring AI-driven health tracking, personalized diet plans, and intelligent medical report analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "notifications"
+  ]
+}
